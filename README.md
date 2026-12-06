@@ -7,5 +7,5 @@ Title:              Lead Agentic AI Engineer
 Loc:                Alliance, OH
 Hobbies:            Programming/Reading/Writing/Music/Gaming
 Currently Playing:  Nothing
-Current Project(s): Undisclosed Title
+Current Project(s): PSBoombox
 ```
